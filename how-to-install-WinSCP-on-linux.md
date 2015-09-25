@@ -1,5 +1,12 @@
-you need to run this script as root
+install dependencies execute one from this commands
 
+```bash
+dnf install wine icoutils imagemagick # fedora 22
+yum install wine icoutils imagemagick # fedora old
+apt-get install wine icoutils imagemagick # ubuntu 
+```
+
+install WinSCP (execute as root)
 ```bash
 wget http://sourceforge.net/projects/winscp/files/WinSCP/5.7.5/winscp575.zip/download -O winscp.zip
 mkdir /opt/WinSCP
