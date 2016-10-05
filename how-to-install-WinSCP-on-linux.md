@@ -9,7 +9,7 @@ apt install wine icoutils imagemagick # ubuntu 16
 
 install WinSCP (execute as root)
 ```bash
-wget http://sourceforge.net/projects/winscp/files/WinSCP/5.7.5/winscp575.zip/download -O winscp.zip
+wget http://sourceforge.net/projects/winscp/files/WinSCP/5.9.2/WinSCP-5.9.2-Portable.zip/download -O winscp.zip
 mkdir /opt/WinSCP
 unzip winscp.zip -d /opt/WinSCP
 chmod +x /opt/WinSCP/WinSCP.exe
