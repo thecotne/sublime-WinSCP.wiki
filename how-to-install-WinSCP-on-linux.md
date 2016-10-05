@@ -3,7 +3,8 @@ install dependencies execute one from this commands
 ```bash
 dnf install wine icoutils imagemagick # fedora 22
 yum install wine icoutils imagemagick # fedora old
-apt-get install wine icoutils imagemagick # ubuntu 
+apt-get install wine icoutils imagemagick # ubuntu old
+apt install wine icoutils imagemagick # ubuntu 16
 ```
 
 install WinSCP (execute as root)
